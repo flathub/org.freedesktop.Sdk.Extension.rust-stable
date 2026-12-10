@@ -26,8 +26,8 @@
                         "aarch64"
                     ],
                     "dest": "rust-armv7-unknown-linux-gnueabihf",
-                    "url": "https://static.rust-lang.org/dist/2026-08-20/rust-1.98.0-armv7-unknown-linux-gnueabihf.tar.xz",
-                    "sha256": "db104aaff49fedb1b64b661b0cd30df64054341fc629612c92b7701858016618",
+                    "url": "https://static.rust-lang.org/dist/2026-11-27/rust-1.100.1-armv7-unknown-linux-gnueabihf.tar.xz",
+                    "sha256": "eae788991b86c2a4e7a9e7c998b0492fafd75b39b2c44df7aa5ce5e30de0adb9",
                     "x-checker-data": {
                         "type": "rust",
                         "package": "rust",
@@ -40,8 +40,8 @@
                         "aarch64"
                     ],
                     "dest": "rust-aarch64-unknown-linux-gnu",
-                    "url": "https://static.rust-lang.org/dist/2026-08-20/rust-1.98.0-aarch64-unknown-linux-gnu.tar.xz",
-                    "sha256": "ac9283184301aeed06ecc9f5aa4c1be7041e18a1b197b6cb6c5d162d98f566da",
+                    "url": "https://static.rust-lang.org/dist/2026-11-27/rust-1.100.1-aarch64-unknown-linux-gnu.tar.xz",
+                    "sha256": "480fe52727ce7372f0b2597c24e462bb3f25d1dc534a05c3e003cf7254e69153",
                     "x-checker-data": {
                         "type": "rust",
                         "package": "rust",
@@ -54,8 +54,8 @@
                         "x86_64"
                     ],
                     "dest": "rust-x86_64-unknown-linux-gnu",
-                    "url": "https://static.rust-lang.org/dist/2026-08-20/rust-1.98.0-x86_64-unknown-linux-gnu.tar.xz",
-                    "sha256": "ed8ee2df70909c88cbaf87a6cfa3920dac00b537de12a6abe6906641e0f5952f",
+                    "url": "https://static.rust-lang.org/dist/2026-11-27/rust-1.100.1-x86_64-unknown-linux-gnu.tar.xz",
+                    "sha256": "cf0d1dc00dbccc0bc63ec0bdb3da8bafe3e969cb3fbfa36dc5e6205467a50fea",
                     "x-checker-data": {
                         "type": "rust",
                         "package": "rust",
@@ -70,8 +70,8 @@
                         "x86_64"
                     ],
                     "dest": "rust-i686-unknown-linux-gnu",
-                    "url": "https://static.rust-lang.org/dist/2026-08-20/rust-1.98.0-i686-unknown-linux-gnu.tar.xz",
-                    "sha256": "1e4aeb1122f8f4ce8cb1c1544ac7a87acbf6cbc28da0144c8e728810e737ef1d",
+                    "url": "https://static.rust-lang.org/dist/2026-11-27/rust-1.100.1-i686-unknown-linux-gnu.tar.xz",
+                    "sha256": "fef1da313a62075dc00e4302a278c2655ca56b248e7e2c0859b062e7a12f7fea",
                     "x-checker-data": {
                         "type": "rust",
                         "package": "rust",
@@ -81,8 +81,8 @@
                 {
                     "type": "archive",
                     "dest": "rust-src",
-                    "url": "https://static.rust-lang.org/dist/2026-08-20/rust-src-1.98.0.tar.xz",
-                    "sha256": "0e977492aed5ff137815bf9b4b796e8a85b80fb2367ed64e82d5c5839870f2bf",
+                    "url": "https://static.rust-lang.org/dist/2026-11-27/rust-src-1.100.1.tar.xz",
+                    "sha256": "7fa2b6310c255785f6567c5745b38a7c75070703f777d0c8c53a867019b31128",
                     "x-checker-data": {
                         "type": "rust",
                         "package": "rust-src",
