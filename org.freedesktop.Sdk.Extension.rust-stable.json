@@ -27,8 +27,8 @@
                         "aarch64"
                     ],
                     "dest": "rust-armv7-unknown-linux-gnueabihf",
-                    "url": "https://static.rust-lang.org/dist/2026-11-27/rust-1.100.1-armv7-unknown-linux-gnueabihf.tar.xz",
-                    "sha256": "eae788991b86c2a4e7a9e7c998b0492fafd75b39b2c44df7aa5ce5e30de0adb9",
+                    "url": "https://static.rust-lang.org/dist/2026-12-24/rust-1.101.0-armv7-unknown-linux-gnueabihf.tar.xz",
+                    "sha256": "c30be18818a9d8ea37d5b71d430cc6d4d87dab43bdf98604b59f13dc1c0c92bc",
                     "x-checker-data": {
                         "type": "rust",
                         "package": "rust",
@@ -41,8 +41,8 @@
                         "aarch64"
                     ],
                     "dest": "rust-aarch64-unknown-linux-gnu",
-                    "url": "https://static.rust-lang.org/dist/2026-11-27/rust-1.100.1-aarch64-unknown-linux-gnu.tar.xz",
-                    "sha256": "480fe52727ce7372f0b2597c24e462bb3f25d1dc534a05c3e003cf7254e69153",
+                    "url": "https://static.rust-lang.org/dist/2026-12-24/rust-1.101.0-aarch64-unknown-linux-gnu.tar.xz",
+                    "sha256": "e220bb96590b2916669dc431dda267366907fdedfc5a9e6877cf47cb70e93d17",
                     "x-checker-data": {
                         "type": "rust",
                         "package": "rust",
@@ -55,8 +55,8 @@
                         "x86_64"
                     ],
                     "dest": "rust-x86_64-unknown-linux-gnu",
-                    "url": "https://static.rust-lang.org/dist/2026-11-27/rust-1.100.1-x86_64-unknown-linux-gnu.tar.xz",
-                    "sha256": "cf0d1dc00dbccc0bc63ec0bdb3da8bafe3e969cb3fbfa36dc5e6205467a50fea",
+                    "url": "https://static.rust-lang.org/dist/2026-12-24/rust-1.101.0-x86_64-unknown-linux-gnu.tar.xz",
+                    "sha256": "1ca5a637c974ee38f38baf6d2bc697d87dc9c221579982d00b44a179f67a8858",
                     "x-checker-data": {
                         "type": "rust",
                         "package": "rust",
@@ -71,8 +71,8 @@
                         "x86_64"
                     ],
                     "dest": "rust-i686-unknown-linux-gnu",
-                    "url": "https://static.rust-lang.org/dist/2026-11-27/rust-1.100.1-i686-unknown-linux-gnu.tar.xz",
-                    "sha256": "fef1da313a62075dc00e4302a278c2655ca56b248e7e2c0859b062e7a12f7fea",
+                    "url": "https://static.rust-lang.org/dist/2026-12-24/rust-1.101.0-i686-unknown-linux-gnu.tar.xz",
+                    "sha256": "a36722e1d8e73a7fbe7ace5cf93f42541d990ca21c455613b5d3c1ae8548bdb5",
                     "x-checker-data": {
                         "type": "rust",
                         "package": "rust",
@@ -82,8 +82,8 @@
                 {
                     "type": "archive",
                     "dest": "rust-src",
-                    "url": "https://static.rust-lang.org/dist/2026-11-27/rust-src-1.100.1.tar.xz",
-                    "sha256": "7fa2b6310c255785f6567c5745b38a7c75070703f777d0c8c53a867019b31128",
+                    "url": "https://static.rust-lang.org/dist/2026-12-24/rust-src-1.101.0.tar.xz",
+                    "sha256": "3b07a7dead424a5f21ed8a09e5b6547180db934f1236b89ad3cd72a2df677256",
                     "x-checker-data": {
                         "type": "rust",
                         "package": "rust-src",
@@ -174,8 +174,8 @@
                     "only-arches": [
                         "x86_64"
                     ],
-                    "url": "https://github.com/rui314/mold/releases/download/v3.0.0/mold-3.0.0-x86_64-linux.tar.gz",
-                    "sha256": "6c90d4a474c7c0409dfb575be03a5345878ac14fdba18de8b40fa58c60121189",
+                    "url": "https://github.com/rui314/mold/releases/download/v3.1.0/mold-3.1.0-x86_64-linux.tar.gz",
+                    "sha256": "9254744b9abdc64614d3a1fdd9b651344f5e41d2519e1a17dc41ff65a37bd76d",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 241732,
@@ -189,8 +189,8 @@
                     "only-arches": [
                         "aarch64"
                     ],
-                    "url": "https://github.com/rui314/mold/releases/download/v3.0.0/mold-3.0.0-aarch64-linux.tar.gz",
-                    "sha256": "52c759d3689babaea4c42af2f31062a74ab83e17ffb5a8090232534c67b70577",
+                    "url": "https://github.com/rui314/mold/releases/download/v3.1.0/mold-3.1.0-aarch64-linux.tar.gz",
+                    "sha256": "0d909d590c4e4bdba49722cf7a6c5afabc1475823d27e5af677eb58bb8f4118e",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 241732,
