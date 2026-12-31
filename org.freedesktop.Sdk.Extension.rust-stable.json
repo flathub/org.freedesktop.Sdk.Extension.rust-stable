@@ -217,8 +217,8 @@
                     "only-arches": [
                         "x86_64"
                     ],
-                    "url": "https://github.com/lu-zero/cargo-c/releases/download/v0.10.28/cargo-c-x86_64-unknown-linux-musl.tar.gz",
-                    "sha256": "debde8114216946e3f48cd8ec0c92e79734ec728baacd73e99d2889b56f18b3b",
+                    "url": "https://github.com/lu-zero/cargo-c/releases/download/v0.10.29/cargo-c-x86_64-unknown-linux-musl.tar.gz",
+                    "sha256": "b621c9f200d7bdf7dfaba4e38c167e9c324f0632f01fa8ebf48db5a810b62355",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/lu-zero/cargo-c/releases/latest",
@@ -233,8 +233,8 @@
                     "only-arches": [
                         "aarch64"
                     ],
-                    "url": "https://github.com/lu-zero/cargo-c/releases/download/v0.10.28/cargo-c-aarch64-unknown-linux-musl.tar.gz",
-                    "sha256": "8a04c74e5e430a8d508142cdbe6174583b9f268f16904484484d75bbffcb01c0",
+                    "url": "https://github.com/lu-zero/cargo-c/releases/download/v0.10.29/cargo-c-aarch64-unknown-linux-musl.tar.gz",
+                    "sha256": "2db2016c597ce1b9f15bc6516dd2b992d52e887c23de203a717056ebd1433520",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/lu-zero/cargo-c/releases/latest",
